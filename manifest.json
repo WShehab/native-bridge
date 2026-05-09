@@ -1,0 +1,25 @@
+{
+    "manifest_version": 2,
+    "name": "Native Bridge",
+    "version": "1.0.0",
+    "description": "Routes browser events to system-level automation",
+    "permissions": [
+        "nativeMessaging",
+        "tabs",
+        "activeTab",
+        "storage"
+    ],
+    "background": {
+        "scripts": ["background.js"],
+        "persistent": true
+    },
+    "browser_action": {
+        "default_title": "Native Bridge"
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "native-bridge@example.com",
+            "strict_min_version": "78.0"
+        }
+    }
+}
